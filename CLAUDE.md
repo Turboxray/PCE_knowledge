@@ -18,3 +18,6 @@ the agent. When adding or editing content:
   mark known unknowns.
 - Public repo: commit messages carry NO AI attribution trailers
   (owner's policy). Credit/attribution decisions belong to Turboxray.
+- Multiple sessions write here: `git pull` BEFORE editing, push right
+  after committing. If new evidence contradicts a [verified] claim,
+  correct the file and note what overturned it.
