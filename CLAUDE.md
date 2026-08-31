@@ -1,0 +1,20 @@
+# Instructions for agents working on this repo
+
+AUDIENCE: these documents are context for AI assistants/agents, not
+tutorials for humans. Humans ask their agent to explain; the files feed
+the agent. When adding or editing content:
+
+- Dense declarative facts. Exact addresses, register names, byte
+  layouts, measured numbers. No narrative, no motivational prose, no
+  storytelling.
+- Tag claims: [verified] = traced/measured/reproduced bit-exactly;
+  [observed] = seen in captures, mechanism unproven; [inferred] =
+  consistent with evidence, unproven. Never present an inference as
+  fact.
+- Flag disambiguation traps explicitly (e.g. overlapping id spaces,
+  header-vs-content format).
+- Procedures as numbered steps with preconditions and failure modes.
+- Only knowledge actually proven in real projects goes in; TBD sections
+  mark known unknowns.
+- Public repo: commit messages carry NO AI attribution trailers
+  (owner's policy). Credit/attribution decisions belong to Turboxray.
