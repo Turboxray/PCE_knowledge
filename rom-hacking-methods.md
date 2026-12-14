@@ -76,9 +76,11 @@ Procedure:
   heartbeat byte; report dropped-frame % and effective fps. Baseline
   before patching. One measured patch reduced dropped frames
   from 11% to zero and increased effective frame rate from 53.4 to 60.0.
-- Cost attribution: exec callbacks + cycle sampling around suspects;
-  express results in scanlines/frame for intuition (1 NTSC scanline ≈
-  455 master cycles ≈ 113.75 CPU cycles at 7.16MHz).
+- Cost attribution [verified] — sample `emu.getMasterClock()` at exec
+  callbacks. NTSC scanlines ≈ Δmaster/1365. At constant CPU speed,
+  ΔCPU = Δmaster/3 (high) or Δmaster/12 (low). The earlier
+  113.75 cycles/line figure belongs to low speed. High speed gives
+  455 cycles/line. See [clock units](pce-hardware.md#timing).
 
 ## Windows tooling gotchas (host side)
 

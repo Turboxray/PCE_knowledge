@@ -18,6 +18,13 @@ the agent. When adding or editing content:
   mark known unknowns.
 - Public repo: commit messages carry NO AI attribution trailers
   (owner's policy). Credit/attribution decisions belong to Turboxray.
+- Use GitHub noreply addresses for public commit metadata. Check both
+  author and committer identities when working in a new clone.
+- Keep reusable findings only. Omit game titles, project names, links
+  to source repositories, local paths, build IDs and personal details.
+  Give hardware, tool versions, test conditions, procedure, results
+  and limits. Label engine-specific observations and workload-specific
+  timings. Describe variants by the technique under test.
 - Multiple sessions write here: `git pull` BEFORE editing, push right
   after committing. If new evidence contradicts a [verified] claim,
   correct the file and note what overturned it.
